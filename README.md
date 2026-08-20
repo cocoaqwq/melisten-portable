@@ -17,7 +17,7 @@ A lightweight portable Windows app for streaming Singapore radio stations, with 
 
 Grab the latest portable build from the [Releases](https://github.com/cocoaqwq/melisten-portable/releases) page.
 
-No installation needed — just download, unzip, and run `melisten.exe`.
+No installation needed - just download, unzip, and run `melisten.exe`.
 
 ## Usage
 
@@ -33,7 +33,7 @@ No installation needed — just download, unzip, and run `melisten.exe`.
 
 ## Notes
 
-- This is a portable build — it doesn't write to the registry or install anything system-wide. You can delete the folder to fully remove it.
+- This is a portable build - it doesn't write to the registry or install anything system-wide. You can delete the folder to fully remove it.
 - Playback is powered by a bundled copy of [VLC media player](https://www.videolan.org/vlc/) (LGPL/GPL licensed).
 - This project is not affiliated with or endorsed by YES 93.3FM, Class 95, MeListen, or Mediacorp.
 
@@ -44,3 +44,8 @@ This project's code is licensed under the [MIT License](LICENSE). Bundled third-
 ## Disclaimer
 
 Streams are sourced from publicly available broadcast URLs. This tool does not host, record, or redistribute any audio content — it's simply a lightweight player.
+
+## Screenshots
+![Discord Rich Presence](https://img.jhh.moe/raw/XS0At9.png)
+
+![Main app](https://img.jhh.moe/raw/fROFCt.png)
